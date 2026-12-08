@@ -56,16 +56,20 @@ function daedalia_thema_security(): void {
 add_action( 'init', 'daedalia_thema_security', 1 );
 
 /**
- * The REST routes of the users only for who may see users.
+ * The REST routes of the users closed to guests (they give away usernames), open to whoever may
+ * see users or write posts (the block editor lists the authors). Any logged-in user keeps
+ * /wp/v2/users/me, their own account: WordPress' dashboard and editors ask for it, and without it
+ * the dashboard of a shop customer or a Daedalia invuller threw an error.
  *
  * @param array $endpoints Routes.
  */
 function daedalia_thema_rest_users( array $endpoints ): array {
-	if ( current_user_can( 'list_users' ) ) {
+	if ( current_user_can( 'list_users' ) || current_user_can( 'edit_posts' ) ) {
 		return $endpoints;
 	}
+	$own = is_user_logged_in();
 	foreach ( array_keys( $endpoints ) as $route ) {
-		if ( str_starts_with( $route, '/wp/v2/users' ) ) {
+		if ( str_starts_with( $route, '/wp/v2/users' ) && ! ( $own && '/wp/v2/users/me' === $route ) ) {
 			unset( $endpoints[ $route ] );
 		}
 	}

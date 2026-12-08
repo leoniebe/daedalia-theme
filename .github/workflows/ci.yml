@@ -35,6 +35,8 @@ jobs:
         run: php tests/ip.php
       - name: Updates only from a newer release of this repository
         run: php tests/updates.php
+      - name: Users REST routes closed to guests, own account kept for logged-in users
+        run: php tests/gebruikers.php
       - name: Every string translated, the built files up to date
         run: composer i18n:check
 

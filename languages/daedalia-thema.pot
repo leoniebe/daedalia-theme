@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Daedalia 0.4.0\n"
+"Project-Id-Version: Daedalia 0.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/daedalia-thema\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-04T13:05:15+00:00\n"
+"POT-Creation-Date: 2026-12-08T08:08:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: daedalia-thema\n"
@@ -103,11 +103,11 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: inc/beveiliging.php:96
+#: inc/beveiliging.php:100
 msgid "Login failed. Check your username or email address and your password."
 msgstr ""
 
-#: inc/beveiliging.php:230
+#: inc/beveiliging.php:234
 msgid "Too many failed attempts. Try again in 15 minutes."
 msgstr ""
 
@@ -188,7 +188,7 @@ msgid "User list closed to guests"
 msgstr ""
 
 #: inc/instellingen.php:36
-msgid "The REST route with the users (and so the usernames) is only for those allowed to see users."
+msgid "The REST route with the users (and so the usernames) is only for those allowed to see users or write posts. Logged-in users still see their own account."
 msgstr ""
 
 #: inc/instellingen.php:37
