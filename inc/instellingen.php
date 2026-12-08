@@ -33,7 +33,7 @@ function daedalia_thema_parts(): array {
 		'migrate'         => $part( 'afslanken', __( 'Remove jQuery Migrate', 'daedalia-thema' ), __( 'Only old plugins need this. Turn it on and check that everything still works.', 'daedalia-thema' ), false ),
 		// Beveiliging.
 		'xmlrpc'          => $part( 'beveiliging', __( 'Turn off XML-RPC', 'daedalia-thema' ), __( 'An old way in for apps that is often used for login attacks. Turn this off if you need the Jetpack app or an old publishing app.', 'daedalia-thema' ) ),
-		'gebruikers'      => $part( 'beveiliging', __( 'User list closed to guests', 'daedalia-thema' ), __( 'The REST route with the users (and so the usernames) is only for those allowed to see users.', 'daedalia-thema' ) ),
+		'gebruikers'      => $part( 'beveiliging', __( 'User list closed to guests', 'daedalia-thema' ), __( 'The REST route with the users (and so the usernames) is only for those allowed to see users or write posts. Logged-in users still see their own account.', 'daedalia-thema' ) ),
 		'auteurs'         => $part( 'beveiliging', __( 'Authors can’t be guessed', 'daedalia-thema' ), __( 'An address like ?author=1 no longer gives away a username.', 'daedalia-thema' ) ),
 		'inlogfouten'     => $part( 'beveiliging', __( 'Login errors give nothing away', 'daedalia-thema' ), __( 'One message for a wrong name and a wrong password.', 'daedalia-thema' ) ),
 		'inlogpogingen'   => $part( 'beveiliging', __( 'Limit login attempts', 'daedalia-thema' ), __( 'After 5 failed attempts with the same name, or 20 from the same address, wait 15 minutes.', 'daedalia-thema' ) ),

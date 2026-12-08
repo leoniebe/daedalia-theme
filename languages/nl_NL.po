@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-03T09:54:11+00:00\n"
-"PO-Revision-Date: 2026-11-04T13:05:16+00:00\n"
+"PO-Revision-Date: 2026-12-08T08:08:49+00:00\n"
 "Language: nl_NL\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: daedalia-thema\n"
@@ -103,11 +103,11 @@ msgstr "De plugin Daedalia %1$s is ouder dan Daedalia %2$s in het thema, en een 
 msgid "Skip to content"
 msgstr "Naar de inhoud"
 
-#: inc/beveiliging.php:96
+#: inc/beveiliging.php:100
 msgid "Login failed. Check your username or email address and your password."
 msgstr "Inloggen is niet gelukt. Controleer je gebruikersnaam of e-mailadres en je wachtwoord."
 
-#: inc/beveiliging.php:230
+#: inc/beveiliging.php:234
 msgid "Too many failed attempts. Try again in 15 minutes."
 msgstr "Te veel mislukte pogingen. Probeer het over 15 minuten opnieuw."
 
@@ -188,8 +188,8 @@ msgid "User list closed to guests"
 msgstr "Gebruikerslijst dicht voor gasten"
 
 #: inc/instellingen.php:36
-msgid "The REST route with the users (and so the usernames) is only for those allowed to see users."
-msgstr "De REST-route met de gebruikers (en dus de gebruikersnamen) is alleen voor wie gebruikers mag zien."
+msgid "The REST route with the users (and so the usernames) is only for those allowed to see users or write posts. Logged-in users still see their own account."
+msgstr "De REST-route met de gebruikers (en dus de gebruikersnamen) is alleen voor wie gebruikers mag zien of berichten mag schrijven. Wie is ingelogd, ziet wel het eigen account."
 
 #: inc/instellingen.php:37
 msgid "Authors can’t be guessed"
